@@ -329,5 +329,14 @@
         "link": "https://jira.gtie.dell.com/browse/JIT-415732",
         "dell_jira_number": "JIT-415732",
         "dell_link": ""
+    },
+    {
+        "status": "Open",
+        "function": "BIOS",
+        "jira_number": "BFGS-132768",
+        "title": "[Wistron-SVR][Gaines 1.5/2.0] Aptio 5.x SA50378 for Nvidia GB200/GB300 (9ABDA)",
+        "link": "https://oneami.atlassian.net/helpcenter/customer/portal/8/BFGS-132768",
+        "dell_jira_number": "",
+        "dell_link": ""
     }
 ]
