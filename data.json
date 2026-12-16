@@ -341,7 +341,7 @@
     },
     {
         "status": "Open",
-        "function": "BIOS",
+        "function": "BIOS+BMC",
         "jira_number": "JIT-424155",
         "title": "MISTRAL | Gaines 1.5 | SMBIOS Type 42 Redfish Host Interface Inconsistency",
         "link": "",
