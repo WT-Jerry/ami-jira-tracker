@@ -25,5 +25,14 @@
         "link": "https://jira.gtie.dell.com/browse/JIT-415732",
         "ami_jira_number": "",
         "ami_link": ""
+    },
+    {
+        "status": "Open",
+        "function": "BIOS+BMC",
+        "jira_number": "JIT-415732",
+        "title": "QUADRATURE Capital | Gaines 2.0 | Some CTs have a Placeholder UUID",
+        "link": "https://jira.gtie.dell.com/browse/JIT-415732",
+        "ami_jira_number": "",
+        "ami_link": ""
     }
 ]
