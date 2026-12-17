@@ -323,15 +323,6 @@
     },
     {
         "status": "Open",
-        "function": "BIOS+BMC",
-        "jira_number": "",
-        "title": "QUADRATURE Capital | Gaines 2.0 | Some CTs have a Placeholder UUID",
-        "link": "https://jira.gtie.dell.com/browse/JIT-415732",
-        "dell_jira_number": "JIT-415732",
-        "dell_link": ""
-    },
-    {
-        "status": "Open",
         "function": "BIOS",
         "jira_number": "BFGS-132768",
         "title": "[Wistron-SVR][Gaines 1.5/2.0] Aptio 5.x SA50378 for Nvidia GB200/GB300 (9ABDA)",
