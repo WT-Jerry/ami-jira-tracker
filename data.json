@@ -259,7 +259,7 @@
         "dell_link": ""
     },
     {
-        "status": "Open",
+        "status": "Closed",
         "function": "BIOS",
         "jira_number": "BFGS-131490",
         "title": "[Wistron-SVR][Gaines 1.5/2.0]Aptio 5.x SA50372 fix for Nvidia GB200/GB300 (9ABDA)",
