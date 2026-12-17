@@ -43,5 +43,14 @@
         "link": "https://jira.gtie.dell.com/browse/JIT-424155",
         "ami_jira_number": "",
         "ami_link": ""
+    },
+    {
+        "status": "Open",
+        "function": "BIOS+BMC",
+        "jira_number": "JIT-424616",
+        "title": "[Gaines 2.0][Coreweave] Trays are booting with a blank SMBIOS identity",
+        "link": "https://jira.gtie.dell.com/browse/JIT-424616",
+        "ami_jira_number": "",
+        "ami_link": ""
     }
 ]
