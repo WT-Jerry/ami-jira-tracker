@@ -322,7 +322,7 @@
         "dell_link": ""
     },
     {
-        "status": "Open",
+        "status": "Closed",
         "function": "BIOS",
         "jira_number": "BFGS-132768",
         "title": "[Wistron-SVR][Gaines 1.5/2.0] Aptio 5.x SA50378 for Nvidia GB200/GB300 (9ABDA)",
