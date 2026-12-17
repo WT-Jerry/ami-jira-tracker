@@ -34,5 +34,14 @@
         "link": "https://jira.gtie.dell.com/browse/JIT-415732",
         "ami_jira_number": "",
         "ami_link": ""
+    },
+    {
+        "status": "Open",
+        "function": "BIOS+BMC",
+        "jira_number": "JIT-424155",
+        "title": "MISTRAL | Gaines 1.5 | SMBIOS Type 42 Redfish Host Interface Inconsistency",
+        "link": "https://jira.gtie.dell.com/browse/JIT-424155",
+        "ami_jira_number": "",
+        "ami_link": ""
     }
 ]
