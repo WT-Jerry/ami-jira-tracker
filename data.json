@@ -268,7 +268,7 @@
         "dell_link": ""
     },
     {
-        "status": "Open",
+        "status": "Closed",
         "function": "BIOS+BMC",
         "jira_number": "BFGS-130642",
         "title": "[Wistron-SVR][Gaines 1.5/2.0] Need documentation to explain the mechanism/behavior of BIOS and BMC communication (data exchange) during POST.",
